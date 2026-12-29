@@ -41,4 +41,13 @@ Currently at **LumivantaX**, with experience across **Fortinet, Cisco, Palo Alto
 
 <br />
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man contribution graph" src="assets/pacman-contribution-graph.svg" width="100%" />
+  </picture>
+</p>
+
+<br />
 <p align="center"><b>LESS NOISE. MORE SIGNAL.</b><br /><sub>NETWORKS &nbsp; / &nbsp; CLOUD &nbsp; / &nbsp; AUTOMATION</sub></p>
